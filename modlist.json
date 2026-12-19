@@ -30,7 +30,12 @@
       "machineURL": "fus",
       "discordURL": "https://discord.gg/eC9KvaBxHv",
       "websiteURL": "",
-      "nexusCollection": null
+      "nexusCollection": {
+        "collectionId": "570568",
+        "slug": "xytopl",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 1
+      }
     },
     "download_metadata": {
       "Hash": "tPjP6Btw95k=",
