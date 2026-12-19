@@ -26,7 +26,7 @@
     "links": {
       "image": "https://staticdelivery.nexusmods.com/mods/1704/images/53186/53186-1639838346-1697175645.png",
       "readme": "https://raw.githubusercontent.com/Kvitekvist/FUS/main/README.md",
-      "download": "https://authored-files.wabbajack.org/FUS.wabbajack_841931d7-4dcf-4f6e-8fc0-f18116c9dfbd",
+      "download": "https://authored-files.wabbajack.org/FUS.wabbajack_07b06a37-adc1-4295-bc46-2d553a1aadb9",
       "machineURL": "fus",
       "discordURL": "https://discord.gg/eC9KvaBxHv",
       "websiteURL": "",
@@ -38,17 +38,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "X37mKmG4JEE=",
-      "Size": 515647219,
-      "NumberOfArchives": 573,
-      "SizeOfArchives": 49488286080,
-      "NumberOfInstalledFiles": 85091,
-      "SizeOfInstalledFiles": 74191681624,
-      "TotalSize": 123679967704
+      "Hash": "h6OGOXWOXwI=",
+      "Size": 515650425,
+      "NumberOfArchives": 575,
+      "SizeOfArchives": 49493818729,
+      "NumberOfInstalledFiles": 85105,
+      "SizeOfInstalledFiles": 74212549254,
+      "TotalSize": 123706367983
     },
     "version": "5.1.1",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-19T14:05:29.3210898Z",
+    "dateUpdated": "2026-12-19T16:29:14.3104699Z",
     "repositoryName": ""
   }
 ]
